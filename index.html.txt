@@ -1,0 +1,6 @@
+<!DOCTYPE html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Konter Pulsa</title>
+<meta http-equiv="refresh" content="1; url=https://script.google.com/macros/s/AKfycbyixq6BXU1xaYEhKTtmNAfi8cNGJp1gsJxiMhEtWcdOG36TW2DAMw4cW3FfRPR4z4M/exec">
+<p>Membuka toko... <a href="https://script.google.com/macros/s/AKfycbyixq6BXU1xaYEhKTtmNAfi8cNGJp1gsJxiMhEtWcdOG36TW2DAMw4cW3FfRPR4z4M/exec">Klik di sini</a></p>
